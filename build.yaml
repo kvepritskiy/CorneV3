@@ -10,11 +10,11 @@ include:
     shield: corne_left
     artifact-name: corne_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_POINTING=y
+    cmake-args: -DCONFIG_ZMK_POINTING=y -DCONFIG_ZMK_STUDIO=y
   - board: nice_nano@2//zmk
     shield: corne_right
     artifact-name: corne_right
-    cmake-args: -DCONFIG_ZMK_POINTING=y
+    cmake-args: -DCONFIG_ZMK_POINTING=y -DCONFIG_ZMK_STUDIO=y
   - board: nice_nano@2//zmk
     shield: settings_reset
     artifact-name: corne_reset
